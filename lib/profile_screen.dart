@@ -194,7 +194,7 @@ class ProfileScreen extends StatelessWidget {
   Widget _buildProfileHeader(BuildContext context) {
     // Get user data from auth service
     final authService = AuthService();
-    String userName = 'Group2';
+    String userName = 'Betta';
     String accountNumber = '4521 7788 0093';
 
     // Try to get user data asynchronously (but we'll just show loading state or use defaults)

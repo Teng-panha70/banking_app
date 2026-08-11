@@ -10,7 +10,7 @@ class AuthService {
   static const String _transactionsKey = 'transactions';
 
   // Demo user credentials
-  static const String _demoUsername = 'group2@bank.com';
+  static const String _demoUsername = 'betta@bank.com';
   static const String _demoPassword = 'Bank1234';
   static const String _demoPin = '1234';
 
@@ -22,7 +22,7 @@ class AuthService {
       final prefs = await SharedPreferences.getInstance();
       final userData = {
         'username': username,
-        'name': 'Group2',
+        'name': 'betta',
         'email': username,
         'isVerified': true,
         'lastLogin': DateTime.now().toIso8601String(),
